@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:3000/api/auth';
+const API_URL = '/api/auth';
 
 // ========== Utility Functions ==========
 function showAlert(message, type = 'danger') {

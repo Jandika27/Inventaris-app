@@ -5,7 +5,11 @@ node_modules/
 .env
 
 # Prisma generated
-backend/prisma/*.db
+*.db
+
+# Temporary scripts
+backend/create_db.js
+backend/create_db.sql
 
 # OS files
 .DS_Store
