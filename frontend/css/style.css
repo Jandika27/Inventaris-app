@@ -1,0 +1,104 @@
+/* ========== Custom Style Override ========== */
+
+:root {
+  --bs-primary: #4361ee;
+  --bs-primary-rgb: 67, 97, 238;
+}
+
+body {
+  background-color: #f5f6fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+/* ========== Auth Pages ========== */
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+}
+
+.auth-card .card-body {
+  padding: 2rem;
+}
+
+.auth-card .card-title {
+  font-weight: 700;
+  color: #2d3436;
+}
+
+/* ========== Navbar ========== */
+.navbar {
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+/* ========== Table ========== */
+.table th {
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #636e72;
+  border-bottom-width: 2px;
+}
+
+.table td {
+  vertical-align: middle;
+  font-size: 0.9rem;
+}
+
+/* ========== Button Styling ========== */
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+}
+
+.btn-primary:hover {
+  background-color: #3a56d4;
+  border-color: #3a56d4;
+}
+
+/* ========== Action Buttons ========== */
+.btn-action {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.8rem;
+}
+
+/* ========== Alert ========== */
+.alert {
+  font-size: 0.9rem;
+  border-radius: 8px;
+}
+
+/* ========== Empty State ========== */
+.empty-state {
+  padding: 3rem 1rem;
+  text-align: center;
+  color: #b2bec3;
+}
+
+.empty-state i {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+/* ========== Search ========== */
+#searchInput {
+  border-radius: 8px;
+  border: 1px solid #dfe6e9;
+}
+
+#searchInput:focus {
+  border-color: var(--bs-primary);
+  box-shadow: 0 0 0 0.2rem rgba(67, 97, 238, 0.15);
+}

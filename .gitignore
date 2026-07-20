@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment variables (berisi password & secret)
+.env
+
+# Prisma generated
+backend/prisma/*.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

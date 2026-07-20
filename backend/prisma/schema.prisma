@@ -1,0 +1,31 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        Int              @id @default(autoincrement())
+  nama      String
+  username  String           @unique
+  password  String
+  createdAt DateTime         @default(now())
+  items     InventarisItem[]
+}
+
+model InventarisItem {
+  id         Int      @id @default(autoincrement())
+  namaBarang String
+  kategori   String
+  jumlah     Int
+  satuan     String
+  lokasi     String
+  keterangan String?
+  userId     Int
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+}
